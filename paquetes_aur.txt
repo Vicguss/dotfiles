@@ -1,0 +1,4 @@
+betterlockscreen
+brave-bin
+yay
+yay-debug

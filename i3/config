@@ -181,7 +181,7 @@ exec_always --no-startup-id picom -b
 # Captura de pantalla puntual con Flameshot
 bindsym Print exec flameshot gui
 
-exec_always --no-startup-id feh --bg-fill /home/vicguss/Downloads/1395363.png
+exec_always --no-startup-id feh --bg-fill /home/vicguss/Downloads/1369866.png
 
 exec_always --no-startup-id picom &
 
@@ -190,3 +190,8 @@ gaps outer 5
 default_border pixel 2
 
 exec_always --no-startup-id ~/.config/polybar/launch.sh
+
+bindsym $mod+Shift+x exec betterlockscreen -l blur
+
+exec --no-startup-id xinput disable 20
+exec --no-startup-id xinput disable 17
